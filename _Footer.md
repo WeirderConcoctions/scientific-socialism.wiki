@@ -1,5 +1,5 @@
 This repository is a collection of my writings and understanding of Scientific Socialist Concepts for public viewing. These writings include:
-Please refer to the sidebar on the right for the Index, Recommended Reading, and Terminology.
+Please refer to the sidebar on the right for the [Index](https://github.com/WeirderConcoctions/scientific-socialism/wiki/Index), [Recommended Reading](https://github.com/WeirderConcoctions/scientific-socialism/wiki/Literature), and Terminology.
 1. Responses to arguments against, or defence of communism.
 2. Interpretations of Communist Theory from a purely Marxist-Leninist-Maoist perspective. This includes Dialectical Materialism, Alienation, Commodity Fetishism, Reification, Stages of Historical Development, etc.
 3. Civil Liberties under various stages of Human History- Primitive Communism, Slave Society, Feudalism, Capitalism, Socialism and Communism.
