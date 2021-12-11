@@ -1,1 +1,1 @@
-Welcome to the scientific-socialism wiki!
+Please refer to the sidebar on the right for the index, terminology, and list of sources and literature.
