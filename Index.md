@@ -5,4 +5,4 @@
 1. [Introduction](https://github.com/WeirderConcoctions/scientific-socialism/blob/main/dialectical-materialism.md)
 
 ## Miscellaneous 
-1. https://github.com/WeirderConcoctions/scientific-socialism/blob/main/responses.md
+1. [Responses to Arguments against Communism](https://github.com/WeirderConcoctions/scientific-socialism/blob/main/responses.md)
