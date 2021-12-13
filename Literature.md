@@ -22,7 +22,7 @@
 5. [Eleanor Marx (1886) - The woman question.](https://www.marxists.org/archive/eleanor-marx/works/womanq.htm)
 6. [Clara Zetkin (1896) - Only with the Proletarian Woman will Socialism Triumph.](https://www.marxists.org/archive/zetkin/1896/10/women.htm)
 7. [Anuradha Ghandy (2006) - Philosophical trends in the Feminist Movement.](https://www.marxists.org/archive/gandhy/2006/philosophical-trends-in-feminist-movement-2nd-printing.pdf)
-8. [Anuradha Ghandy (2001) - Fascism, Fundamentalism and Patriarchy](https://www.marxists.org/archive/gandhy/2001/00001.htm)
+8. [Anuradha Ghandy (2001) - Selected Works on Feminism, Caste, and Tribal Issues in India](https://files.catbox.moe/29ov2r.pdf)
 
 ## **Materialism and Idealism:**
 
